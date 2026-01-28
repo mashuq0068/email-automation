@@ -18,7 +18,7 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
-import { Plus, Edit, Trash2, Play, Loader2 } from "lucide-react";
+import { Plus, Edit, Trash2, Play, Loader2, CheckCircle2 } from "lucide-react";
 import {
   Dialog,
   DialogContent,
@@ -144,6 +144,7 @@ export default function Home() {
       );
 
       const result = await response.json();
+      console.log(result);
 
       if (result?.success) {
         toast({

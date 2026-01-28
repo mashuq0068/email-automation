@@ -296,10 +296,8 @@ const addNode = (type) => {
 };
 
 
-
-
   // Function to handle node double click for editing
-  const onNodeDoubleClick = (event, node) => {
+const onNodeDoubleClick = (event, node) => {
     if (node.type === "action") {
       setActionDialog({
         open: true,
@@ -316,7 +314,7 @@ const addNode = (type) => {
         datetime: node.data.datetime || "",
       });
     }
-  };
+};
 
   // Functions to save node edits
 const saveActionNode = () => {
@@ -331,9 +329,8 @@ const saveActionNode = () => {
 };
 
 
-
   // Function to save delay node edits
-  const saveDelayNode = () => {
+const saveDelayNode = () => {
     const data =
       delayDialog.type === "relative"
         ? { type: "relative", value: delayDialog.value, unit: delayDialog.unit }
@@ -358,10 +355,10 @@ const saveActionNode = () => {
       unit: "minutes",
       datetime: "",
     });
-  };
+};
 
   // Function to handle save automation
-  const handleSave = async () => {
+const handleSave = async () => {
     // Validate action nodes before saving
     const invalidNodes = nodes.filter(
       (node) =>
@@ -433,7 +430,7 @@ const saveActionNode = () => {
         variant: "destructive",
       });
     }
-  };
+};
 
   if (loading) {
     return (

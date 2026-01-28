@@ -56,7 +56,7 @@ export const deleteController = async (req, res) => {
 export const testController = async (req, res) => {
   try {
     const result = await automationService.testAutomationRun(req.params.id, req.body.testEmail);
-    res.json({
+    res.status(200).json({
       success: true,
       message: 'Test run completed',
       ...result
