@@ -1,0 +1,62 @@
+{
+  "timestamp": "2026-01-27T18:17:17.124523",
+  "overall_success": true,
+  "results": [
+    {
+      "test": "Health Check",
+      "success": true,
+      "message": "Server is healthy",
+      "details": null,
+      "timestamp": "2026-01-27T18:16:45.234367"
+    },
+    {
+      "test": "Get All Automations",
+      "success": true,
+      "message": "Retrieved 1 automations",
+      "details": null,
+      "timestamp": "2026-01-27T18:16:45.459420"
+    },
+    {
+      "test": "Create Automation",
+      "success": true,
+      "message": "Created automation with ID: 5d2a046c-7292-4d7e-87eb-5bf5e306bf08",
+      "details": null,
+      "timestamp": "2026-01-27T18:16:45.710998"
+    },
+    {
+      "test": "Get Single Automation",
+      "success": true,
+      "message": "Retrieved automation successfully",
+      "details": null,
+      "timestamp": "2026-01-27T18:16:45.935943"
+    },
+    {
+      "test": "Update Automation",
+      "success": true,
+      "message": "Automation updated successfully",
+      "details": null,
+      "timestamp": "2026-01-27T18:16:46.165248"
+    },
+    {
+      "test": "Test Run Automation",
+      "success": true,
+      "message": "Automation executed with 3 steps",
+      "details": "Recipients: ['test@example.com']",
+      "timestamp": "2026-01-27T18:16:46.858919"
+    },
+    {
+      "test": "Test Run Automation",
+      "success": false,
+      "message": "Connection error: HTTPConnectionPool(host='localhost', port=5000): Read timed out. (read timeout=30)",
+      "details": null,
+      "timestamp": "2026-01-27T18:17:16.891480"
+    },
+    {
+      "test": "Delete Automation",
+      "success": true,
+      "message": "Automation deleted successfully",
+      "details": null,
+      "timestamp": "2026-01-27T18:17:17.124340"
+    }
+  ]
+}
